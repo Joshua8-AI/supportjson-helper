@@ -1,0 +1,43 @@
+/* ==========================================================================
+   SupportJSON Helper — Custom styles
+   (Tailwind handles the bulk of styling via utility classes in index.html)
+   ========================================================================== */
+
+/* -- Dark scrollbar (WebKit) --------------------------------------------- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+::-webkit-scrollbar-thumb {
+  background: #374151;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+
+/* -- Dark scrollbar (Firefox) -------------------------------------------- */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #374151 #111827;
+}
+
+/* -- Disabled buttons ---------------------------------------------------- */
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* -- Textarea focus glow ------------------------------------------------- */
+textarea:focus {
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.3);
+}
+
+/* -- JSON output word-wrap ----------------------------------------------- */
+pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}

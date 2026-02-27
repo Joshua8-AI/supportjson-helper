@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    ports:
+      - "4100:8000"
+    env_file:
+      - path: .env
+        required: false
+    extra_hosts:
+      # Allows the container to reach LLMs running on the Docker host
+      # (e.g. Ollama at http://host.docker.internal:11434).
+      - "host.docker.internal:host-gateway"
+    restart: unless-stopped
